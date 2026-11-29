@@ -69,16 +69,14 @@ namespace LibroTrueque
             }
 
             Session["UsuarioId"] = usuarioId;
-            txtContrasena.Text = "";
-            lblMensaje.CssClass = "text-success";
-            lblMensaje.Text = "Sesión iniciada correctamente.";
+            Response.Redirect("~/MisLibros.aspx");
         }
 
         private static bool VerificarContrasena(string contrasena, string hashGuardado)
         {
+            // El registro guarda el hash en el formato iteraciones:sal:hash.
             string[] partes = hashGuardado.Split(':');
 
-            // Registro guarda el hash como iteraciones:sal:hash.
             if (partes.Length != 3 || partes[0] != "600000")
             {
                 return false;
