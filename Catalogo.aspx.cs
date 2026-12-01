@@ -45,7 +45,7 @@ namespace LibroTrueque
                 .ConnectionStrings["LibroTruequeDB"].ConnectionString;
 
             const string sql = @"
-                SELECT Titulo, Materia, Grado, Editorial, EstadoFisico
+                SELECT Id, Titulo, Materia, Grado, Editorial, EstadoFisico
                 FROM Libros
                 WHERE Disponible = 1
                   AND UsuarioId <> @UsuarioId

@@ -42,6 +42,14 @@
                 <asp:BoundField DataField="Grado" HeaderText="Grado" />
                 <asp:BoundField DataField="Editorial" HeaderText="Editorial" />
                 <asp:BoundField DataField="EstadoFisico" HeaderText="Estado físico" />
+
+                <asp:TemplateField HeaderText="Acción">
+    <ItemTemplate>
+        <asp:HyperLink runat="server" Text="Proponer intercambio"
+            CssClass="btn btn-sm btn-outline-primary"
+            NavigateUrl='<%# Eval("Id", "~/ProponerIntercambio.aspx?libro={0}") %>' />
+    </ItemTemplate>
+</asp:TemplateField>
             </Columns>
         </asp:GridView>
     </div>

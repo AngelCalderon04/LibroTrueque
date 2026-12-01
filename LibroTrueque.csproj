@@ -122,8 +122,11 @@
     <Content Include="Default.aspx" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
+    <Content Include="LibrosNecesitados.aspx" />
     <Content Include="Login.aspx" />
+    <Content Include="MisIntercambios.aspx" />
     <Content Include="MisLibros.aspx" />
+    <Content Include="ProponerIntercambio.aspx" />
     <Content Include="Registro.aspx" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
@@ -220,12 +223,26 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="LibrosNecesitados.aspx.cs">
+      <DependentUpon>LibrosNecesitados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LibrosNecesitados.aspx.designer.cs">
+      <DependentUpon>LibrosNecesitados.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MisIntercambios.aspx.cs">
+      <DependentUpon>MisIntercambios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MisIntercambios.aspx.designer.cs">
+      <DependentUpon>MisIntercambios.aspx</DependentUpon>
     </Compile>
     <Compile Include="MisLibros.aspx.cs">
       <DependentUpon>MisLibros.aspx</DependentUpon>
@@ -235,6 +252,13 @@
       <DependentUpon>MisLibros.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProponerIntercambio.aspx.cs">
+      <DependentUpon>ProponerIntercambio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProponerIntercambio.aspx.designer.cs">
+      <DependentUpon>ProponerIntercambio.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Registro.aspx.cs">
       <DependentUpon>Registro.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
