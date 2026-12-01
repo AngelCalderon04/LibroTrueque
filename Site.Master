@@ -64,6 +64,12 @@
                               Libros que necesito
                                </a>
                             </li>
+                        <li class="nav-item">
+                             <asp:LinkButton ID="btnCerrarSesion" runat="server"
+                              CssClass="nav-link" Text="Cerrar sesión"
+                               CausesValidation="False"
+                              OnClick="btnCerrarSesion_Click" />
+                        </li>
 
                     </ul>
                 </div>
